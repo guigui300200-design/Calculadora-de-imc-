@@ -1,74 +1,32 @@
-# Calculadora-de-imc-
-Calculadora de IMC com Classificação
-Este programa em Python solicita ao usuário seu nome, peso e altura, calcula o IMC (Índice de Massa Corporal), classifica o resultado em categorias e exibe a mensagem com emojis.
+# Calculadora de IMC (Índice de Massa Corporal)
 
-Como funciona
-O usuário informa:
+## Descrição
+Este programa em Python solicita ao usuário o nome, peso e altura, calcula o Índice de Massa Corporal (IMC) e imprime o resultado junto com uma classificação simples do estado corporal.
 
-Nome
+## Como usar
+1. Execute o programa.
+2. Digite seu nome quando solicitado.
+3. Digite seu peso em quilogramas.
+4. Digite sua altura em metros.
+5. Veja o resultado do IMC e a classificação correspondente:
+   - Abaixo de 18.5: ABAIXO DO PESO
+   - Entre 18.5 e 24.9: PESO NORMAL
+   - Acima de 24.9: OBESIDADE
 
-Peso (em kg)
+## Código
 
-Altura (em metros)
-
-O programa calcula o IMC usando a fórmula:
-
-𝐼
-𝑀
-𝐶
-=
-𝑝
-𝑒
-𝑠
-𝑜
-𝑎
-𝑙
-𝑡
-𝑢
-𝑟
-𝑎
-2
-IMC= 
-altura 
-2
- 
-peso
-​
- 
-Classifica o IMC em:
-
-Abaixo do peso (IMC < 18.5)
-
-Peso normal (18.5 ≤ IMC < 24.9)
-
-Obesidade (IMC ≥ 24.9)
-
-Exibe o resultado da classificação junto com o nome e o IMC formatado com duas casas decimais.
-
-Exemplo de uso
-yaml
-Copiar
-Editar
-digite seu nome: Maria
-digite seu peso: 65
-digite sua altura: 1.68
-PESO NORMAL😁😁
-O nome dele é : Maria e o imc é:  23.03
-Código
-python
-Copiar
-Editar
+```python
 nome = input("digite seu nome")
 peso = float(input("digite seu peso"))
 altura = float(input("digite sua altura"))
 
-imc = peso / (altura * altura)
+imc = peso /( altura * altura)
+
+print(f"O nome dele é : {nome} e o imc é: {imc: .2f}")
 
 if imc < 18.5:
     print("ABAIXO DO PESO💀💀")
 elif imc < 24.9:
     print("PESO NORMAL😁😁")
-else:
+else: 
     print("OBESIDADE🍔🍔")
-
-print(f"O nome dele é : {nome} e o imc é: {imc: .2f}")
